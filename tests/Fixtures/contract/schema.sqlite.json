@@ -1,0 +1,302 @@
+{
+    "reviews": {
+        "columns": [
+            {
+                "name": "id",
+                "type": "integer",
+                "nullable": false,
+                "default": null,
+                "auto_increment": true
+            },
+            {
+                "name": "parent_id",
+                "type": "integer",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "reviewable_type",
+                "type": "varchar",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "reviewable_id",
+                "type": "integer",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "author_type",
+                "type": "varchar",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "author_id",
+                "type": "integer",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "rating",
+                "type": "integer",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "status",
+                "type": "varchar",
+                "nullable": false,
+                "default": "'pending'",
+                "auto_increment": false
+            },
+            {
+                "name": "verified",
+                "type": "tinyint(1)",
+                "nullable": false,
+                "default": "'0'",
+                "auto_increment": false
+            },
+            {
+                "name": "title",
+                "type": "varchar",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "content",
+                "type": "text",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "meta",
+                "type": "text",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "helpful_count",
+                "type": "integer",
+                "nullable": false,
+                "default": "'0'",
+                "auto_increment": false
+            },
+            {
+                "name": "unhelpful_count",
+                "type": "integer",
+                "nullable": false,
+                "default": "'0'",
+                "auto_increment": false
+            },
+            {
+                "name": "approved_at",
+                "type": "datetime",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "created_at",
+                "type": "datetime",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "updated_at",
+                "type": "datetime",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "deleted_at",
+                "type": "datetime",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            }
+        ],
+        "indexes": [
+            {
+                "name": "primary",
+                "columns": [
+                    "id"
+                ],
+                "unique": true,
+                "primary": true
+            },
+            {
+                "name": "reviews_author_type_author_id_index",
+                "columns": [
+                    "author_type",
+                    "author_id"
+                ],
+                "unique": false,
+                "primary": false
+            },
+            {
+                "name": "reviews_rating_index",
+                "columns": [
+                    "rating"
+                ],
+                "unique": false,
+                "primary": false
+            },
+            {
+                "name": "reviews_reviewable_type_reviewable_id_index",
+                "columns": [
+                    "reviewable_type",
+                    "reviewable_id"
+                ],
+                "unique": false,
+                "primary": false
+            },
+            {
+                "name": "reviews_reviewable_type_reviewable_id_status_index",
+                "columns": [
+                    "reviewable_type",
+                    "reviewable_id",
+                    "status"
+                ],
+                "unique": false,
+                "primary": false
+            },
+            {
+                "name": "reviews_status_index",
+                "columns": [
+                    "status"
+                ],
+                "unique": false,
+                "primary": false
+            },
+            {
+                "name": "reviews_verified_index",
+                "columns": [
+                    "verified"
+                ],
+                "unique": false,
+                "primary": false
+            }
+        ],
+        "foreign_keys": [
+            {
+                "columns": [
+                    "parent_id"
+                ],
+                "foreign_table": "reviews",
+                "foreign_columns": [
+                    "id"
+                ],
+                "on_update": "no action",
+                "on_delete": "cascade"
+            }
+        ]
+    },
+    "review_votes": {
+        "columns": [
+            {
+                "name": "id",
+                "type": "integer",
+                "nullable": false,
+                "default": null,
+                "auto_increment": true
+            },
+            {
+                "name": "review_id",
+                "type": "integer",
+                "nullable": false,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "voter_type",
+                "type": "varchar",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "voter_id",
+                "type": "integer",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "helpful",
+                "type": "tinyint(1)",
+                "nullable": false,
+                "default": "'1'",
+                "auto_increment": false
+            },
+            {
+                "name": "created_at",
+                "type": "datetime",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "updated_at",
+                "type": "datetime",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            }
+        ],
+        "indexes": [
+            {
+                "name": "primary",
+                "columns": [
+                    "id"
+                ],
+                "unique": true,
+                "primary": true
+            },
+            {
+                "name": "review_votes_review_id_voter_type_voter_id_unique",
+                "columns": [
+                    "review_id",
+                    "voter_type",
+                    "voter_id"
+                ],
+                "unique": true,
+                "primary": false
+            },
+            {
+                "name": "review_votes_voter_type_voter_id_index",
+                "columns": [
+                    "voter_type",
+                    "voter_id"
+                ],
+                "unique": false,
+                "primary": false
+            }
+        ],
+        "foreign_keys": [
+            {
+                "columns": [
+                    "review_id"
+                ],
+                "foreign_table": "reviews",
+                "foreign_columns": [
+                    "id"
+                ],
+                "on_update": "no action",
+                "on_delete": "cascade"
+            }
+        ]
+    }
+}

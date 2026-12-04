@@ -1,0 +1,110 @@
+{
+    "moderation": [
+        {
+            "title": null,
+            "content": "What a rip off",
+            "decision": "reject",
+            "reason": "This review contains language that is not allowed."
+        },
+        {
+            "title": null,
+            "content": "ripoff",
+            "decision": "pending",
+            "reason": null
+        },
+        {
+            "title": null,
+            "content": "trip offer",
+            "decision": "pending",
+            "reason": null
+        },
+        {
+            "title": "F*CK",
+            "content": "this",
+            "decision": "reject",
+            "reason": "This review contains language that is not allowed."
+        },
+        {
+            "title": null,
+            "content": "You IDIÓT!",
+            "decision": "reject",
+            "reason": "This review contains language that is not allowed."
+        },
+        {
+            "title": null,
+            "content": "idiot",
+            "decision": "pending",
+            "reason": null
+        },
+        {
+            "title": null,
+            "content": "Ty idíot",
+            "decision": "pending",
+            "reason": null
+        },
+        {
+            "title": null,
+            "content": "You idiót",
+            "decision": "reject",
+            "reason": "This review contains language that is not allowed."
+        },
+        {
+            "title": null,
+            "content": "Ты дурак",
+            "decision": "reject",
+            "reason": "This review contains language that is not allowed."
+        },
+        {
+            "title": "Spam",
+            "content": null,
+            "decision": "reject",
+            "reason": "This review contains language that is not allowed."
+        },
+        {
+            "title": null,
+            "content": "spammer",
+            "decision": "pending",
+            "reason": null
+        },
+        {
+            "title": null,
+            "content": "***",
+            "decision": "pending",
+            "reason": null
+        },
+        {
+            "title": null,
+            "content": "   ",
+            "decision": "pending",
+            "reason": null
+        },
+        {
+            "title": "Great",
+            "content": "Loved it",
+            "decision": "pending",
+            "reason": null
+        }
+    ],
+    "messages": {
+        "en": {
+            "out_of_range": "The rating 6 must be between 1 and 5.",
+            "empty": "A review must have either a rating or content.",
+            "duplicate": "This author has already reviewed this subject.",
+            "banned_word": "This review contains language that is not allowed.",
+            "too_many_1": "A review may have at most 1 photo.",
+            "too_many_3": "A review may have at most 3 photos.",
+            "too_many_5": "A review may have at most 5 photos.",
+            "photos_disabled": "Review photos are disabled; enable reviews.photos.enabled to attach photos."
+        },
+        "sk": {
+            "out_of_range": "Hodnotenie 6 musí byť v rozsahu od 1 do 5.",
+            "empty": "Recenzia musí obsahovať hodnotenie alebo text.",
+            "duplicate": "Tento autor už k tejto položke pridal recenziu.",
+            "banned_word": "Táto recenzia obsahuje nepovolené výrazy.",
+            "too_many_1": "Recenzia môže mať najviac 1 fotografiu.",
+            "too_many_3": "Recenzia môže mať najviac 3 fotografie.",
+            "too_many_5": "Recenzia môže mať najviac 5 fotografií.",
+            "photos_disabled": "Fotografie v recenziách sú vypnuté; ak ich chcete pripájať, zapnite reviews.photos.enabled."
+        }
+    }
+}

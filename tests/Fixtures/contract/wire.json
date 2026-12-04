@@ -1,0 +1,355 @@
+{
+    "statuses": [
+        "pending",
+        "approved",
+        "rejected"
+    ],
+    "errors": {
+        "duplicate": "This author has already reviewed this subject.",
+        "out_of_range": "The rating 9 must be between 1 and 5.",
+        "empty": "A review must have either a rating or content."
+    },
+    "remove_vote_without_a_vote": false,
+    "events": [
+        {
+            "event": "ReviewCreated",
+            "review": 1,
+            "status": "pending"
+        },
+        {
+            "event": "ReviewCreated",
+            "review": 2,
+            "status": "approved"
+        },
+        {
+            "event": "ReviewApproved",
+            "review": 2
+        },
+        {
+            "event": "ReviewCreated",
+            "review": 3,
+            "status": "pending"
+        },
+        {
+            "event": "ReviewApproved",
+            "review": 1
+        },
+        {
+            "event": "ReviewUpdated",
+            "review": 1,
+            "status": "pending"
+        },
+        {
+            "event": "ReviewApproved",
+            "review": 1
+        },
+        {
+            "event": "ReviewRejected",
+            "review": 3,
+            "reason": "Off topic"
+        },
+        {
+            "event": "ReviewApproved",
+            "review": 3
+        },
+        {
+            "event": "ReviewVerified",
+            "review": 1,
+            "verified": true
+        },
+        {
+            "event": "ReviewVerified",
+            "review": 2,
+            "verified": false
+        },
+        {
+            "event": "ReviewUpdated",
+            "review": 2,
+            "status": "approved"
+        },
+        {
+            "event": "ReviewVerified",
+            "review": 2,
+            "verified": true
+        },
+        {
+            "event": "ReviewResponded",
+            "parent": 1,
+            "response": 4
+        },
+        {
+            "event": "ReviewVoted",
+            "review": 1,
+            "vote": 1,
+            "helpful": true
+        },
+        {
+            "event": "ReviewVoted",
+            "review": 1,
+            "vote": 2,
+            "helpful": true
+        },
+        {
+            "event": "ReviewVoted",
+            "review": 1,
+            "vote": 3,
+            "helpful": false
+        },
+        {
+            "event": "ReviewVoted",
+            "review": 2,
+            "vote": 4,
+            "helpful": false
+        },
+        {
+            "event": "ReviewVoted",
+            "review": 2,
+            "vote": 5,
+            "helpful": false
+        },
+        {
+            "event": "ReviewVoted",
+            "review": 1,
+            "vote": 3,
+            "helpful": true
+        },
+        {
+            "event": "ReviewVoteRemoved",
+            "review": 1,
+            "voter": 2
+        },
+        {
+            "event": "ReviewCreated",
+            "review": 5,
+            "status": "pending"
+        },
+        {
+            "event": "ReviewDeleted",
+            "review": 5
+        }
+    ],
+    "reviews": [
+        {
+            "id": 1,
+            "parent_id": null,
+            "reviewable": 1,
+            "author": 1,
+            "rating": 4,
+            "status": "approved",
+            "verified": true,
+            "title": "Solid",
+            "content": "Works well, still",
+            "meta": {
+                "source": "web"
+            },
+            "helpful_count": 2,
+            "unhelpful_count": 0,
+            "approved_at": "2026-01-02T04:00:00+00:00",
+            "created_at": "2026-01-02T03:04:05+00:00",
+            "updated_at": "2026-01-02T04:00:00+00:00",
+            "deleted_at": null
+        },
+        {
+            "id": 2,
+            "parent_id": null,
+            "reviewable": 1,
+            "author": 2,
+            "rating": 2,
+            "status": "approved",
+            "verified": true,
+            "title": null,
+            "content": "Meh",
+            "meta": null,
+            "helpful_count": 0,
+            "unhelpful_count": 2,
+            "approved_at": "2026-01-02T03:05:05+00:00",
+            "created_at": "2026-01-02T03:05:05+00:00",
+            "updated_at": "2026-01-02T04:00:00+00:00",
+            "deleted_at": null
+        },
+        {
+            "id": 3,
+            "parent_id": null,
+            "reviewable": 1,
+            "author": 3,
+            "rating": null,
+            "status": "approved",
+            "verified": false,
+            "title": null,
+            "content": "No stars, just words",
+            "meta": [],
+            "helpful_count": 0,
+            "unhelpful_count": 0,
+            "approved_at": "2026-01-02T04:00:00+00:00",
+            "created_at": "2026-01-02T03:06:05+00:00",
+            "updated_at": "2026-01-02T04:00:00+00:00",
+            "deleted_at": null
+        },
+        {
+            "id": 4,
+            "parent_id": 1,
+            "reviewable": 1,
+            "author": 4,
+            "rating": null,
+            "status": "approved",
+            "verified": false,
+            "title": "Owner",
+            "content": "Thank you!",
+            "meta": null,
+            "helpful_count": 0,
+            "unhelpful_count": 0,
+            "approved_at": "2026-01-02T05:00:00+00:00",
+            "created_at": "2026-01-02T05:00:00+00:00",
+            "updated_at": "2026-01-02T05:00:00+00:00",
+            "deleted_at": null
+        },
+        {
+            "id": 5,
+            "parent_id": null,
+            "reviewable": 1,
+            "author": 4,
+            "rating": 1,
+            "status": "pending",
+            "verified": false,
+            "title": null,
+            "content": "Gone",
+            "meta": null,
+            "helpful_count": 0,
+            "unhelpful_count": 0,
+            "approved_at": null,
+            "created_at": "2026-01-02T05:00:00+00:00",
+            "updated_at": "2026-01-02T05:00:00+00:00",
+            "deleted_at": "2026-01-02T05:00:00+00:00"
+        }
+    ],
+    "votes": [
+        {
+            "id": 1,
+            "review": 1,
+            "voter": 1,
+            "helpful": true
+        },
+        {
+            "id": 3,
+            "review": 1,
+            "voter": 3,
+            "helpful": true
+        },
+        {
+            "id": 4,
+            "review": 2,
+            "voter": 1,
+            "helpful": false
+        },
+        {
+            "id": 5,
+            "review": 2,
+            "voter": 2,
+            "helpful": false
+        }
+    ],
+    "resource": {
+        "id": 1,
+        "parent_id": null,
+        "rating": 4,
+        "status": "approved",
+        "verified": true,
+        "title": "Solid",
+        "content": "Works well, still",
+        "helpful_count": 2,
+        "unhelpful_count": 0,
+        "helpful_score": 2,
+        "author": {
+            "id": 1,
+            "type": "Member"
+        },
+        "reviewable": {
+            "id": 1,
+            "type": "Catalog"
+        },
+        "responses": [
+            {
+                "id": 4,
+                "parent_id": 1,
+                "rating": null,
+                "status": "approved",
+                "verified": false,
+                "title": "Owner",
+                "content": "Thank you!",
+                "helpful_count": 0,
+                "unhelpful_count": 0,
+                "helpful_score": 0,
+                "author": {
+                    "id": 4,
+                    "type": "Member"
+                },
+                "reviewable": {
+                    "id": 1,
+                    "type": "Catalog"
+                },
+                "photos": [],
+                "created_at": "2026-01-02T05:00:00+00:00",
+                "updated_at": "2026-01-02T05:00:00+00:00",
+                "approved_at": "2026-01-02T05:00:00+00:00"
+            }
+        ],
+        "photos": [],
+        "created_at": "2026-01-02T03:04:05+00:00",
+        "updated_at": "2026-01-02T04:00:00+00:00",
+        "approved_at": "2026-01-02T04:00:00+00:00"
+    },
+    "resource_without_responses": {
+        "id": 2,
+        "parent_id": null,
+        "rating": 2,
+        "status": "approved",
+        "verified": true,
+        "title": null,
+        "content": "Meh",
+        "helpful_count": 0,
+        "unhelpful_count": 2,
+        "helpful_score": -2,
+        "author": {
+            "id": 2,
+            "type": "Member"
+        },
+        "reviewable": {
+            "id": 1,
+            "type": "Catalog"
+        },
+        "photos": [],
+        "created_at": "2026-01-02T03:05:05+00:00",
+        "updated_at": "2026-01-02T04:00:00+00:00",
+        "approved_at": "2026-01-02T03:05:05+00:00"
+    },
+    "orderings": {
+        "latest_first": [
+            3,
+            1,
+            2
+        ],
+        "most_helpful": [
+            1,
+            3,
+            2
+        ],
+        "approved": [
+            1,
+            2,
+            3
+        ],
+        "responses": [
+            4
+        ]
+    },
+    "summary": {
+        "average": 3,
+        "count": 3,
+        "distribution": {
+            "4": 1,
+            "2": 1
+        },
+        "photo_count": 0,
+        "reviews_with_photos": 0
+    }
+}

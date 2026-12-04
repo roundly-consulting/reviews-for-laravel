@@ -1,0 +1,166 @@
+{
+    "none": {
+        "ratings": [],
+        "summary": {
+            "average": null,
+            "count": 0,
+            "distribution": [],
+            "photo_count": 0,
+            "reviews_with_photos": 0
+        },
+        "reviews_count": 0,
+        "reviews_avg": null
+    },
+    "text_only": {
+        "ratings": [
+            null
+        ],
+        "summary": {
+            "average": null,
+            "count": 1,
+            "distribution": [],
+            "photo_count": 0,
+            "reviews_with_photos": 0
+        },
+        "reviews_count": 1,
+        "reviews_avg": null
+    },
+    "one": {
+        "ratings": [
+            5
+        ],
+        "summary": {
+            "average": 5,
+            "count": 1,
+            "distribution": {
+                "5": 1
+            },
+            "photo_count": 0,
+            "reviews_with_photos": 0
+        },
+        "reviews_count": 1,
+        "reviews_avg": 5
+    },
+    "thirds": {
+        "ratings": [
+            5,
+            4,
+            4
+        ],
+        "summary": {
+            "average": 4.333333333333333,
+            "count": 3,
+            "distribution": {
+                "5": 1,
+                "4": 2
+            },
+            "photo_count": 0,
+            "reviews_with_photos": 0
+        },
+        "reviews_count": 3,
+        "reviews_avg": 4.3333333333333
+    },
+    "half": {
+        "ratings": [
+            1,
+            2
+        ],
+        "summary": {
+            "average": 1.5,
+            "count": 2,
+            "distribution": {
+                "2": 1,
+                "1": 1
+            },
+            "photo_count": 0,
+            "reviews_with_photos": 0
+        },
+        "reviews_count": 2,
+        "reviews_avg": 1.5
+    },
+    "mixed": {
+        "ratings": [
+            1,
+            2,
+            2,
+            5,
+            5,
+            5,
+            4
+        ],
+        "summary": {
+            "average": 3.4285714285714284,
+            "count": 7,
+            "distribution": {
+                "5": 3,
+                "4": 1,
+                "2": 2,
+                "1": 1
+            },
+            "photo_count": 0,
+            "reviews_with_photos": 0
+        },
+        "reviews_count": 7,
+        "reviews_avg": 3.4285714285714
+    },
+    "sevenths": {
+        "ratings": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2
+        ],
+        "summary": {
+            "average": 1.1428571428571428,
+            "count": 7,
+            "distribution": {
+                "2": 1,
+                "1": 6
+            },
+            "photo_count": 0,
+            "reviews_with_photos": 0
+        },
+        "reviews_count": 7,
+        "reviews_avg": 1.1428571428571
+    },
+    "with_text": {
+        "ratings": [
+            3,
+            null,
+            4
+        ],
+        "summary": {
+            "average": 3.5,
+            "count": 3,
+            "distribution": {
+                "4": 1,
+                "3": 1
+            },
+            "photo_count": 0,
+            "reviews_with_photos": 0
+        },
+        "reviews_count": 3,
+        "reviews_avg": 3.5
+    },
+    "photos": {
+        "ratings": [
+            5,
+            3,
+            4
+        ],
+        "summary": {
+            "average": 4,
+            "count": 3,
+            "distribution": {
+                "5": 1,
+                "4": 1,
+                "3": 1
+            },
+            "photo_count": 3,
+            "reviews_with_photos": 2
+        }
+    }
+}
