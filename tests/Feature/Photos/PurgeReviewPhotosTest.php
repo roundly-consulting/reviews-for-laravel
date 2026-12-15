@@ -64,3 +64,19 @@ it('keeps photos available after a restore', function (): void {
     expect($review->fresh()->photoCount())->toBe(1)
         ->and(Media::query()->count())->toBe(1);
 });
+
+// 2026-12-15 chat review (Rust twin): clearing the bucket skips trashed media, so a trashed photo
+// outlived its force-deleted review.
+it('clears trashed photos and their files on force-delete', function (): void {
+    $review = reviewWithPhoto();
+    $photo = Media::query()->firstOrFail();
+    $photo->delete(); // trash
+    $path = $photo->getPath();
+
+    expect(Storage::disk('public')->exists($path))->toBeTrue();
+
+    $review->forceDelete();
+
+    expect(Media::withTrashed()->count())->toBe(0)
+        ->and(Storage::disk('public')->exists($path))->toBeFalse();
+});
