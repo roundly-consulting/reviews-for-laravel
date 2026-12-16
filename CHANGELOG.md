@@ -6,6 +6,8 @@ All notable changes to `reviews-for-laravel` are documented in this file. The fo
 
 ## Unreleased
 
+## 2.0.1 - 2026-12-16
+
 ### Fixed
 
 - Force-deleting a review also deletes its trashed photos (rows and files); clearing the bucket
